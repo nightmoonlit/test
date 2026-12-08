@@ -1,0 +1,4 @@
+﻿week,period,daily_avg_min,total_usage_min,screen_on_avg_min,screen_off_avg_min,youtube_min,webtoon_min,kakaotalk_min,youtube_ratio,kakaotalk_ratio,next_week_daily_avg_min,next_week_risk_level
+46,11월 8일-11월 14일,344,2410,331,933,1456,426,159,60.4,6.6,371.0,주의
+47,11월 15일-11월 21일,371,2599,324,821,2131,212,189,82.0,7.3,377.0,주의
+48,11월 22일-11월 28일,377,2642,337,864,1794,319,219,67.9,8.3,,
